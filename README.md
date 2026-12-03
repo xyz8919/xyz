@@ -1,3 +1,2 @@
-https://sltask.netlify.app/       
-https://chatgpt.com/share/6b097d03-51d0-83ec-9664-e17ee6e496ce?ogimg=plain
+https://chatgpt.com/share/6b10d959-604c-83ec-80b9-f2a617c31952?ogimg=plain
  
